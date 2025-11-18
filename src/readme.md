@@ -1,0 +1,3 @@
+Lorem Ipsum is simply dummy text of the printing and typesetting industry, used since the 1500s.
+It is derived from a work by the Roman statesman and philosopher Cicero, specifically from "De finibus bonorum et malorum," with words altered to create nonsensical Latin.
+Today, it serves as a standard placeholder text in various design and publishing contexts, allowing designers to focus on layout without being distracted by meaningful content.
